@@ -211,6 +211,34 @@ h2 { margin-bottom: 0; font-size: clamp(36px, 4vw, 48px); line-height: 1.2; }
 .contact-card h2 { margin-bottom: 18px; font-size: 30px; }
 .contact-card p { color: var(--muted); font-size: 13px; }
 .contact-card .button { margin-top: 8px; }
+.contact-page-grid { display: grid; grid-template-columns: 1.15fr .85fr; align-items: start; gap: 22px; }
+.contact-form-card, .contact-details-card { padding: 30px; border: 1px solid var(--line); background: var(--white); }
+.contact-form-card h2 { margin: 0 0 8px; font: 600 32px var(--serif); }
+.contact-intro { margin: 0 0 12px; color: var(--muted); font-size: 13px; }
+.form-note { margin: 0; color: var(--muted); font-size: 11px; line-height: 1.7; }
+.form-note a { color: var(--teal); font-weight: 700; }
+.contact-form-card form { margin-top: 22px; }
+.contact-form-card label { display: block; margin: 0 0 6px; color: var(--ink); font-size: 11px; font-weight: 700; }
+.contact-form-card input, .contact-form-card textarea { width: 100%; margin-bottom: 16px; padding: 11px 12px; border: 1px solid #dcded8; border-radius: 2px; color: var(--ink); background: var(--paper); font-size: 13px; }
+.contact-form-card input:focus, .contact-form-card textarea:focus { outline: 2px solid rgba(23, 78, 83, .25); border-color: var(--teal); }
+.contact-form-card textarea { min-height: 130px; resize: vertical; }
+.contact-form-card button { cursor: pointer; }
+.form-fields-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.contact-school-heading { display: flex; align-items: center; gap: 13px; padding-bottom: 20px; border-bottom: 1px solid var(--line); }
+.contact-school-heading .brand-logo { width: 54px; height: 54px; }
+.contact-school-heading h2 { margin: 0 0 4px; font: 600 18px/1.35 var(--serif); }
+.contact-school-heading p { margin: 0; color: var(--muted); font-size: 10px; line-height: 1.5; }
+.contact-data-row { display: grid; grid-template-columns: 30px 1fr; gap: 12px; margin-top: 19px; }
+.contact-index { width: 28px; height: 28px; display: grid; place-items: center; border: 1px solid #e6deca; border-radius: 50%; color: #99732e; font: italic 12px var(--serif); }
+.contact-data-row h3 { margin: 0 0 3px; font-size: 11px; }
+.contact-data-row p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.7; }
+.contact-data-row a { color: var(--teal); font-weight: 600; }
+.contact-links-section { background: #f1eee5; }
+.contact-quick-links { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.contact-quick-links a { display: flex; justify-content: space-between; gap: 12px; padding: 16px; border: 1px solid var(--line); color: var(--ink); background: var(--white); font-size: 11px; font-weight: 600; transition: color .2s ease, transform .2s ease; }
+.contact-quick-links a:hover { transform: translateY(-2px); color: var(--teal); }
+.contact-quick-links a span { color: #99732e; }
+.facebook-handle { margin-top: 13px !important; color: #bfceca !important; }
 .info-row { display: flex; gap: 13px; margin-bottom: 22px; }
 .info-row:last-child { margin-bottom: 0; }
 .info-symbol { width: 36px; height: 36px; display: grid; flex-shrink: 0; place-items: center; border-radius: 50%; color: var(--teal); background: #edf2ee; }
@@ -245,6 +273,8 @@ h2 { margin-bottom: 0; font-size: clamp(36px, 4vw, 48px); line-height: 1.2; }
   .program-grid, .level-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .strand-grid-tvl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .education-feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .contact-page-grid { grid-template-columns: 1fr; }
+  .contact-quick-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 700px) {
   .container { width: min(100% - 36px, 540px); }
@@ -276,6 +306,8 @@ h2 { margin-bottom: 0; font-size: clamp(36px, 4vw, 48px); line-height: 1.2; }
   .education-department { padding: 23px 18px; }
   .check-list, .education-feature-grid { grid-template-columns: 1fr; }
   .compass-grid { grid-template-columns: 1fr; }
+  .form-fields-row, .contact-quick-links { grid-template-columns: 1fr; }
+  .contact-form-card, .contact-details-card { padding: 23px 18px; }
   .value-grid { margin-top: 40px; }
   .value-card { min-height: 0; padding: 23px 20px; }
   .section-heading, .page-hero-inner { display: block; }
