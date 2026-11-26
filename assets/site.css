@@ -42,23 +42,23 @@ button, input, textarea, select { font: inherit; }
 .text-link { display: inline-flex; align-items: center; gap: 10px; color: var(--teal); font-size: 13px; font-weight: 700; }
 .text-link:hover { color: #a57828; }
 
-.hero { position: relative; padding: 60px 0 28px; background: #f3f0e8; overflow: hidden; }
-.hero-grid { display: grid; grid-template-columns: .92fr 1.08fr; align-items: center; gap: 70px; }
+.hero { position: relative; padding: 52px 0 20px; background: #f3f0e8; overflow: hidden; }
+.hero-grid { display: grid; grid-template-columns: .92fr 1.08fr; align-items: center; gap: 54px; }
 .hero-copy { padding: 0 0 18px 22px; }
 .eyebrow { margin: 0 0 16px; color: #99732e; font-size: 10px; font-weight: 700; letter-spacing: .18em; line-height: 1.5; text-transform: uppercase; }
 .eyebrow-line { display: inline-block; width: 27px; height: 1px; margin: 0 9px 3px 0; background: var(--gold); }
 h1, h2, h3, p { margin-top: 0; }
 h1, h2 { font-family: var(--serif); font-weight: 600; letter-spacing: -.035em; }
-.hero h1 { margin: 0 0 22px; font-size: clamp(42px, 4.2vw, 56px); line-height: 1.1; }
+.hero h1 { margin: 0 0 20px; font-size: clamp(40px, 3.8vw, 50px); line-height: 1.1; }
 h1 em, h2 em { color: var(--teal); font-weight: 600; }
 .hero-lead { max-width: 440px; margin-bottom: 26px; color: #5d6b6d; font-size: 15px; line-height: 1.85; }
 .hero-actions { display: flex; align-items: center; gap: 28px; flex-wrap: wrap; }
-.hero-note { display: flex; align-items: center; gap: 13px; margin-top: 46px; }
+.hero-note { display: flex; align-items: center; gap: 13px; margin-top: 32px; }
 .note-icon { width: 34px; height: 34px; display: grid; place-items: center; border: 1px solid #d6c9a9; border-radius: 50%; color: #a17b34; }
 .hero-note strong, .hero-note small { display: block; }
 .hero-note strong { font-size: 11px; }
 .hero-note small { color: var(--muted); font-size: 10px; }
-.hero-visual { position: relative; min-height: 490px; }
+.hero-visual { position: relative; min-height: 430px; }
 .hero-image { position: absolute; inset: 0 0 20px 20px; width: calc(100% - 20px); height: calc(100% - 20px); object-fit: cover; object-position: center; }
 .hero-visual::before { position: absolute; z-index: 1; inset: 20px 20px 0 0; border: 1px solid var(--gold); content: ""; pointer-events: none; }
 .image-caption { position: absolute; z-index: 2; right: -15px; bottom: 1px; display: flex; align-items: center; gap: 12px; min-width: 220px; padding: 17px 20px; background: var(--white); box-shadow: 0 12px 35px rgba(20, 45, 50, .1); }
@@ -68,16 +68,17 @@ h1 em, h2 em { color: var(--teal); font-weight: 600; }
 .image-caption small { color: var(--muted); font-size: 10px; }
 .hero-stamp { position: absolute; z-index: 2; top: 43px; left: -20px; width: 77px; height: 77px; display: grid; align-content: center; justify-items: center; border-radius: 50%; color: var(--white); background: var(--teal); font: 700 21px var(--serif); line-height: 1.1; }
 .hero-stamp small { font: 500 7px var(--sans); letter-spacing: .12em; }
-.hero-bottom { display: flex; align-items: center; gap: 20px; padding-top: 48px; color: #687678; font-size: 9px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.hero-bottom { display: flex; align-items: center; gap: 20px; padding-top: 32px; color: #687678; font-size: 9px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
 .hero-bottom-rule { width: 42px; height: 1px; background: var(--gold); }
 
-.section-pad { padding: 100px 0; }
-.intro-grid { display: grid; grid-template-columns: 1fr 1fr; align-items: end; gap: 90px; }
+.section-pad { padding: 84px 0; }
+.intro-grid { display: grid; grid-template-columns: 1fr 1fr; align-items: end; gap: 58px; }
 h2 { margin-bottom: 0; font-size: clamp(36px, 4vw, 48px); line-height: 1.2; }
+.intro-grid h2 { font-size: clamp(32px, 3.6vw, 43px); }
 .intro-copy { max-width: 490px; padding-bottom: 5px; }
 .intro-copy p { margin-bottom: 20px; color: var(--muted); font-size: 14px; line-height: 1.9; }
-.value-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; margin-top: 65px; }
-.value-card { position: relative; min-height: 210px; padding: 27px 24px 24px; border-top: 1px solid var(--line); background: transparent; }
+.value-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 52px; }
+.value-card { position: relative; min-height: 195px; padding: 24px 22px; border-top: 1px solid var(--line); background: transparent; }
 .card-number { position: absolute; top: 28px; right: 24px; color: #a9afb0; font-size: 10px; letter-spacing: .12em; }
 .value-icon { display: grid; place-items: center; width: 38px; height: 38px; margin-bottom: 20px; border-radius: 50%; color: var(--teal); background: #edf2ee; font-size: 17px; }
 .value-card h3 { margin-bottom: 8px; font: 600 19px var(--serif); }
@@ -87,7 +88,7 @@ h2 { margin-bottom: 0; font-size: clamp(36px, 4vw, 48px); line-height: 1.2; }
 .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 40px; margin-bottom: 40px; }
 .section-heading > p { max-width: 370px; margin-bottom: 4px; color: var(--muted); font-size: 13px; line-height: 1.8; }
 .pathway-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-.pathway-card { position: relative; min-height: 275px; display: flex; flex-direction: column; padding: 26px; overflow: hidden; transition: transform .2s ease; }
+.pathway-card { position: relative; min-height: 250px; display: flex; flex-direction: column; padding: 25px; overflow: hidden; transition: transform .2s ease; }
 .pathway-card:hover { transform: translateY(-5px); }
 .pathway-blue { color: var(--white); background: var(--teal); }
 .pathway-gold { color: var(--ink); background: #e4d3ad; }
@@ -288,17 +289,18 @@ h2 { margin-bottom: 0; font-size: clamp(36px, 4vw, 48px); line-height: 1.2; }
   .primary-nav.is-open { display: flex; flex-direction: column; }
   .primary-nav > a:not(.button) { padding: 11px 5px; border-bottom: 1px solid var(--line); }
   .nav-cta { margin-top: 12px; }
-  .hero { padding-top: 42px; }
-  .hero-grid { grid-template-columns: 1fr; gap: 34px; }
-  .hero h1 { font-size: clamp(43px, 12vw, 60px); }
+  .hero { padding-top: 34px; }
+  .hero-grid { grid-template-columns: 1fr; gap: 25px; }
+  .hero h1 { font-size: clamp(34px, 8.8vw, 36px); }
   .hero-lead { font-size: 14px; }
-  .hero-note { margin-top: 30px; }
-  .hero-visual { min-height: 340px; margin: 0 9px 15px 0; }
+  .hero-note { margin-top: 24px; }
+  .hero-visual { min-height: 230px; margin: 0 9px 8px 0; }
   .hero-stamp { left: -8px; }
   .image-caption { right: -8px; }
-  .hero-bottom { padding-top: 15px; font-size: 8px; gap: 10px; }
-  .section-pad { padding: 70px 0; }
-  .intro-grid, .content-grid { grid-template-columns: 1fr; gap: 25px; }
+  .hero-bottom { padding-top: 12px; font-size: 8px; gap: 10px; }
+  .section-pad { padding: 48px 0; }
+  .intro-grid, .content-grid { grid-template-columns: 1fr; gap: 20px; }
+  .intro-grid h2 { font-size: 32px; }
   .value-grid, .pathway-grid, .plain-card-grid, .simple-statements { grid-template-columns: 1fr; gap: 12px; }
   .pillar-grid { grid-template-columns: 1fr; gap: 12px; }
   .program-grid, .level-card-grid { grid-template-columns: 1fr; }
@@ -308,14 +310,19 @@ h2 { margin-bottom: 0; font-size: clamp(36px, 4vw, 48px); line-height: 1.2; }
   .compass-grid { grid-template-columns: 1fr; }
   .form-fields-row, .contact-quick-links { grid-template-columns: 1fr; }
   .contact-form-card, .contact-details-card { padding: 23px 18px; }
-  .value-grid { margin-top: 40px; }
-  .value-card { min-height: 0; padding: 23px 20px; }
+  .value-grid { margin-top: 24px; }
+  .value-card { display: grid; grid-template-columns: 34px 1fr; column-gap: 12px; min-height: 0; padding: 17px 16px; }
+  .card-number { top: 17px; right: 16px; }
+  .value-icon { grid-row: 1 / span 2; width: 34px; height: 34px; margin: 0; }
+  .value-card h3 { margin: 0 25px 4px 0; }
+  .value-card p { grid-column: 2; }
   .section-heading, .page-hero-inner { display: block; }
   .section-heading > p, .page-hero-inner > p { margin-top: 20px; }
-  .pathway-card { min-height: 235px; }
-  .quote-section { padding: 68px 0; }
+  .pathway-card { min-height: 175px; padding: 20px; }
+  .pathway-icon { margin: 12px 0 8px; }
+  .quote-section { padding: 46px 0; }
   .quote-inner p { line-height: 1.8; }
-  .cta-panel { display: block; padding: 35px 25px; }
+  .cta-panel { display: block; padding: 30px 22px; }
   .cta-panel h2 { font-size: 33px; }
   .cta-panel .button { margin-top: 24px; }
   .footer-main { grid-template-columns: 1fr; gap: 20px; padding-top: 32px; }
