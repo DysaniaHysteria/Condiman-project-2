@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img">
+  <rect width="1000" height="700" fill="#e9e4d8"/>
+  <rect x="65" y="62" width="870" height="445" rx="10" fill="#f9f6ef"/>
+  <rect x="112" y="107" width="776" height="275" fill="#174e53"/>
+  <text x="168" y="183" fill="#e4c981" font-family="Georgia,serif" font-size="34">Wonder begins with a question.</text>
+  <path d="M170 220h425m-425 34h302" stroke="#90aaa0" stroke-width="7" stroke-linecap="round"/>
+  <path d="m712 307 44-50 38 41 51-72 43 81" fill="none" stroke="#d3a449" stroke-width="8"/>
+  <g>
+    <circle cx="667" cy="428" r="39" fill="#805943"/><path d="M614 473q53-34 106 0l40 118H574z" fill="#d3a449"/>
+    <circle cx="342" cy="447" r="32" fill="#704a3b"/><path d="M300 485q42-27 84 0l32 97H267z" fill="#90aaa0"/>
+    <circle cx="474" cy="451" r="31" fill="#986e50"/><path d="M432 488q42-26 84 0l31 94H399z" fill="#e4c981"/>
+  </g>
+  <path d="M262 575h513v30H262z" fill="#bb8f55"/>
+  <path d="M0 615h1000v85H0z" fill="#d6c6a9"/>
+  <path d="M0 679h1000v21H0z" fill="#174e53"/>
+  <circle cx="138" cy="113" r="14" fill="#d3a449"/>
+</svg>

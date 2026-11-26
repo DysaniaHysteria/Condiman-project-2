@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img">
+  <rect width="1000" height="700" fill="#e8e1d2"/>
+  <rect x="77" y="67" width="846" height="468" fill="#f8f4eb"/>
+  <rect x="117" y="112" width="300" height="372" fill="#174e53"/>
+  <rect x="440" y="112" width="420" height="372" fill="#dce8df"/>
+  <path d="M461 132h377v177H461z" fill="#a8c1b4"/>
+  <path d="M483 290V149h334v141zm35-111h260m-260 44h260m-260 44h260" fill="none" stroke="#f8f4eb" stroke-width="9"/>
+  <g fill="#d3a449">
+    <rect x="140" y="145" width="38" height="117" rx="4"/><rect x="184" y="134" width="44" height="128" rx="4" fill="#e7d4a9"/><rect x="234" y="156" width="42" height="106" rx="4" fill="#90aaa0"/><rect x="282" y="127" width="38" height="135" rx="4"/><rect x="326" y="146" width="54" height="116" rx="4" fill="#b9cec2"/>
+    <rect x="140" y="298" width="55" height="143" rx="4" fill="#90aaa0"/><rect x="201" y="315" width="42" height="126" rx="4" fill="#e7d4a9"/><rect x="250" y="284" width="46" height="157" rx="4"/><rect x="302" y="307" width="42" height="134" rx="4" fill="#b9cec2"/><rect x="350" y="291" width="30" height="150" rx="4" fill="#e7d4a9"/>
+  </g>
+  <path d="M438 485h437v23H438z" fill="#704a3b"/>
+  <path d="M439 507h18v76h-18zm417 0h18v76h-18z" fill="#704a3b"/>
+  <path d="M0 584h1000v116H0z" fill="#d6c6a9"/>
+  <path d="M126 581h754v23H126z" fill="#174e53"/>
+  <path d="M147 604h21v72h-21zm692 0h21v72h-21z" fill="#174e53"/>
+  <path d="M372 541q44-43 88 0v42h-88z" fill="#d3a449"/><circle cx="416" cy="517" r="23" fill="#805943"/>
+  <path d="M273 551h133v17H273z" fill="#f8f4eb"/><path d="M295 529h46v22h-46zm52-16h38v38h-38z" fill="#e1bd6e"/>
+  <path d="M0 685h1000v15H0z" fill="#174e53"/>
+</svg>

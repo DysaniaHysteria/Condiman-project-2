@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img">
+  <rect width="1000" height="700" fill="#e9e4d8"/>
+  <rect x="58" y="55" width="884" height="460" rx="12" fill="#f8f5ed"/>
+  <rect x="100" y="94" width="800" height="277" fill="#d9e7df"/>
+  <path d="M100 340h800v31H100z" fill="#d3a449"/>
+  <rect x="139" y="128" width="160" height="183" fill="#b5cec2"/>
+  <path d="M159 284V153h119v131zm23-109h72m-72 34h72m-72 34h52" fill="none" stroke="#6b9484" stroke-width="8"/>
+  <rect x="340" y="131" width="510" height="154" rx="5" fill="#174e53"/>
+  <text x="390" y="218" fill="#f7f1e4" font-family="Georgia,serif" font-size="48">Learn together</text>
+  <g>
+    <circle cx="304" cy="430" r="42" fill="#805943"/><path d="M246 478q58-33 116 0l38 122H209z" fill="#d3a449"/>
+    <circle cx="502" cy="422" r="46" fill="#704a3b"/><path d="M439 474q63-37 126 0l43 126H396z" fill="#174e53"/>
+    <circle cx="704" cy="432" r="40" fill="#986e50"/><path d="M649 477q55-33 110 0l39 123H610z" fill="#90aaa0"/>
+  </g>
+  <path d="M157 594h680l69 53H88z" fill="#bb8f55"/>
+  <path d="M117 647h755v28H117z" fill="#704a3b"/>
+  <path d="M0 675h1000v25H0z" fill="#d3a449"/>
+  <circle cx="174" cy="118" r="16" fill="#d3a449"/><path d="m174 91 5 17 17 5-17 5-5 17-5-17-17-5 17-5z" fill="#d3a449"/>
+</svg>
