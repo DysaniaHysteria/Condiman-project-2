@@ -12,6 +12,34 @@
   --sans: "DM Sans", "Segoe UI", sans-serif;
 }
 
+.home-page {
+  --ink: #172944;
+  --muted: #59687c;
+  --paper: #fbf9f3;
+  --cream: #f2ecdd;
+  --teal: #173b6a;
+  --teal-dark: #0d2447;
+  --gold: #c9a22c;
+  --line: #e3ddcf;
+  --serif: "Cambria", "Georgia", serif;
+  --sans: "Segoe UI", "Trebuchet MS", Arial, sans-serif;
+}
+
+.home-page h1, .home-page h2 { font-weight: 700; letter-spacing: -.045em; }
+.home-page h1 em, .home-page h2 em { color: #a77c19; }
+.home-page .eyebrow { color: #826316; }
+.home-page .site-header { border-color: rgba(23, 41, 68, .12); }
+.home-page .hero { background: #f1efe8; }
+.home-page .hero-lead, .home-page .intro-copy p { color: var(--muted); font-size: 15px; }
+.home-page .hero-note strong { font-size: 12px; }
+.home-page .hero-note small { font-size: 11px; }
+.home-page .pathways-section { background: #f0ecdf; }
+.home-page .value-icon { color: var(--teal); background: #e7edf5; }
+.home-page .value-card p, .home-page .pathway-card p { font-size: 13px; }
+.home-page .pathway-gold { background: #e8d9b2; }
+.home-page .site-footer { background: var(--teal-dark); }
+.home-page .footer-links a:hover { color: #f0d477; }
+
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body { margin: 0; color: var(--ink); background: var(--paper); font-family: var(--sans); font-size: 16px; line-height: 1.65; }
@@ -337,4 +365,8 @@ h2 { margin-bottom: 0; font-size: clamp(36px, 4vw, 48px); line-height: 1.2; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
+
+@media (max-width: 700px) {
+  .home-page .hero h1 { font-size: clamp(34px, 8.8vw, 36px); }
 }
